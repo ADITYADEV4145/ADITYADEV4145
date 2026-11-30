@@ -10,7 +10,7 @@
 </p>
 
 <!-- START:profile-gif -->
-<img align="right" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="300" alt="Animated coding and typing scene" />
+<img align="right" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300" alt="Animated programmer working at a computer" />
 <!-- END:profile-gif -->
 
 <h2>⚡ A Few Quick Facts</h2>
@@ -94,17 +94,17 @@
 <!-- START_SECTION:ascii_graph -->
 
 ```text
-  210 commits ┤                                                          ╭────────────
-  189 commits ┤                                            ╭─────────────╯
-  168 commits ┤          ╭─────────────────────────────────╯
-  147 commits ┤         ╭╯
-  126 commits ┤        ╭╯
-  105 commits ┤      ╭─╯
-   84 commits ┤     ╭╯
-   63 commits ┤    ╭╯
-   42 commits ┤  ╭─╯
-   21 commits ┤ ╭╯
-    0 commits ┤─╯
+   50 commits ┤
+   45 commits ┤                                                  ╭────────────────────
+   40 commits ┤                                                ╭─╯
+   35 commits ┤                                             ╭──╯
+   30 commits ┤                                           ╭─╯
+   25 commits ┤                                         ╭─╯
+   20 commits ┤                               ╭─────────╯
+   15 commits ┤                   ╭───────────╯
+   10 commits ┤               ╭───╯
+    5 commits ┤           ╭───╯
+    0 commits ┤───────────╯
               ┼─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┤
               -7d      -6d       -5d       -4d       -3d       -2d       -1d      now
 ```
