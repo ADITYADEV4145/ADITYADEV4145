@@ -10,7 +10,7 @@
 </p>
 
 <!-- START:profile-gif -->
-<img align="right" src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="300" alt="Animated programmer working at a computer" />
+<img align="right" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="300" alt="Animated developer illustration" />
 <!-- END:profile-gif -->
 
 <h2>⚡ A Few Quick Facts</h2>
@@ -94,8 +94,8 @@
 <!-- START_SECTION:ascii_graph -->
 
 ```text
-  120 commits ┤                                                                      │
-  108 commits ┤                                                           ╭──────────╯
+  120 commits ┤                                                                 ╭─────
+  108 commits ┤                                                           ╭─────╯
    96 commits ┤                                                          ╭╯
    84 commits ┤                                                         ╭╯
    72 commits ┤                                                        ╭╯
