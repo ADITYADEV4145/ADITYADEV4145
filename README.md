@@ -10,7 +10,7 @@
 </p>
 
 <!-- START:profile-gif -->
-<img align="right" src="https://media1.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" alt="Animated developer working at a computer while the room catches fire" />
+<img align="right" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="300" alt="Animated coding and typing scene" />
 <!-- END:profile-gif -->
 
 <h2>⚡ A Few Quick Facts</h2>
@@ -94,17 +94,17 @@
 <!-- START_SECTION:ascii_graph -->
 
 ```text
-  140 commits ┤                                                                      │
-  126 commits ┤                                                                     ╭╯
-  112 commits ┤                                                                    ╭╯
-   98 commits ┤                                                                  ╭─╯
-   84 commits ┤                                                                 ╭╯
-   70 commits ┤                                                               ╭─╯
-   56 commits ┤                                                              ╭╯
-   42 commits ┤                                                          ╭───╯
-   28 commits ┤          ╭───────────────────────────────────────────────╯
-   14 commits ┤    ╭─────╯
-    0 commits ┤────╯
+  120 commits ┤
+  108 commits ┤                                                           ╭───────────
+   96 commits ┤                                                          ╭╯
+   84 commits ┤                                                         ╭╯
+   72 commits ┤                                                        ╭╯
+   60 commits ┤                                                      ╭─╯
+   48 commits ┤                                                     ╭╯
+   36 commits ┤                                                    ╭╯
+   24 commits ┤                                                   ╭╯
+   12 commits ┤                        ╭──────────────────────────╯
+    0 commits ┤────────────────────────╯
               ┼─────────┬─────────┬─────────┬─────────┬─────────┬─────────┬─────────┤
               -7d      -6d       -5d       -4d       -3d       -2d       -1d      now
 ```
