@@ -10,7 +10,7 @@
 </p>
 
 <!-- START:profile-gif -->
-<img align="right" src="./assets/gifs/hacking-in-progress.gif" width="300" alt="Hacking in progress on a computer workstation" />
+<img align="right" src="https://media.giphy.com/media/mTPjPA6SSXgTsnZ1Dh/giphy.gif" width="300" alt="Animated GIF selected by Aditya" />
 <!-- END:profile-gif -->
 
 <h2>⚡ A Few Quick Facts</h2>
@@ -94,8 +94,8 @@
 <!-- START_SECTION:ascii_graph -->
 
 ```text
-  120 commits ┤
-  108 commits ┤                     ╭─────────────────────────────────────────────────
+  120 commits ┤                                                                      │
+  108 commits ┤                     ╭────────────────────────────────────────────────╯
    96 commits ┤                   ╭─╯
    84 commits ┤                  ╭╯
    72 commits ┤                 ╭╯
